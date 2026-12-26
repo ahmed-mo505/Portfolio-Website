@@ -557,3 +557,11 @@ code {
   font-size: 0.88rem;
   color: var(--accent-2);
 }
+
+/* Mobile swipe menu */
+@media (max-width: 640px) {
+  html, body { overflow-x: clip; }
+  body { touch-action: pan-y pinch-zoom; min-height: 100dvh; }
+  .nav { visibility: hidden; transition: transform 0.28s cubic-bezier(0.4,0,0.2,1), visibility 0.28s; }
+  .nav.show { visibility: visible; }
+}
